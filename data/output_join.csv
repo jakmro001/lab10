@@ -1,0 +1,11 @@
+id,nazwa_produktu,dostawca,kategoria,kwota,region,rok
+835,Chleb,BakeryPl,Żywność,4985.42,Wschód,2024
+326,Słuchawki,AudioPro,Odzież,4977.45,Wschód,2023
+175,Piłka,SportMax,Żywność,4966.75,Wschód,2023
+557,Laptop,TechCorp,Elektronika,4962.15,Południe,2023
+66,Słuchawki,AudioPro,Odzież,4960.75,Południe,2022
+882,Mleko,DairyFarm,Elektronika,4958.8,Północ,2022
+511,Kurtka,FashionCo,Odzież,4958.03,Wschód,2024
+669,Słuchawki,AudioPro,Sport,4955.72,Wschód,2024
+944,Piłka,SportMax,Odzież,4945.25,Południe,2022
+830,Chleb,BakeryPl,Odzież,4942.2,Zachód,2024
